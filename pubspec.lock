@@ -481,10 +481,10 @@ packages:
     dependency: "direct main"
     description:
       name: get_time_ago
-      sha256: "8e52496635b19e033ec66d59969bc691f2b2ae903a1a7411ea7feb18e0091583"
+      sha256: "443fb2010c64727f9ac237342d7179d1dbd751f9813bcb7d49426d7df9db328f"
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.1"
+    version: "3.0.2"
   google_identity_services_web:
     dependency: transitive
     description:
